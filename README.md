@@ -1,20 +1,25 @@
-# AnkuDev
+# Adam Ankudowicz · AnkuDev
 
-**Aplikacje webowe, monitoring danych i elektronika DIY**
+**Aplikacje webowe, mapy i elektronika DIY**
 
-Tworzę narzędzia do śledzenia danych publicznych i buduję urządzenia, które reagują na pomiary z czujników.
+Tworzę narzędzia, które pomagają zaplanować jazdę, sprawdzić lokalne komunikaty lub zautomatyzować trening. Pracuję z Pythonem, JavaScriptem i ESP32.
 
-## Projekty
+## Wybrane projekty
 
-### [Monitor OSD Community](https://github.com/Ankudev/Monitor_OSD_Community)
+### Rule9 · pogoda na trasie rowerowej
 
-Aplikacja do przeglądania komunikatów o awariach i planowanych przerwach w dostawie prądu. Obsługuje formaty pięciu operatorów i udostępnia mapę, historię zdarzeń oraz API.
+Aplikacja webowa, która sprawdza prognozę wzdłuż trasy GPX z uwzględnieniem godziny startu i tempa jazdy. Pokazuje m.in. wiatr i ryzyko opadów na trasie. Obsługuje też import tras ze Stravy.
 
-**Python · API · mapy**  
-[Otwórz demo z symulowanymi zdarzeniami](https://osd-demo.bieda.it/)
+[Sprawdź pogodę na trasie w Rule9](https://rule9.bike/)
 
-### [HRM SmartFan](https://github.com/Ankudev/HRM_SmartFan_Controller)
+### Monitor OSD Community · komunikaty o przerwach w dostawie prądu
 
-Sterownik wentylatora do treningu w domu. Odczytuje tętno z pasa przez Bluetooth i automatycznie dopasowuje nawiew. Ustawienia i tryb ręczny są dostępne w panelu na telefon.
+Projekt w Pythonie, który porządkuje komunikaty o awariach i planowanych wyłączeniach od pięciu operatorów sieci dystrybucyjnych. Udostępnia mapę miejscowości, historię zdarzeń i API do odczytu.
 
-**ESP32-S3 · C++ · Bluetooth Low Energy**
+[Kod i dokumentacja Monitor OSD](https://github.com/Ankudev/Monitor_OSD_Community) · [Demo z symulowanymi zdarzeniami](https://osd-demo.bieda.it/)
+
+### HRM SmartFan · nawiew sterowany tętnem
+
+Sterownik wentylatora na ESP32-S3 dla osób trenujących w domu. Odczytuje tętno z pasa przez Bluetooth Low Energy i dostosowuje moc nawiewu. Ustawienia można zmieniać w panelu na telefonie.
+
+[Kod i dokumentacja HRM SmartFan](https://github.com/Ankudev/HRM_SmartFan_Controller)
