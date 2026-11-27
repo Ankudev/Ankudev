@@ -1,25 +1,23 @@
 # Adam Ankudowicz · AnkuDev
 
-**Aplikacje webowe, mapy i elektronika DIY**
-
-Tworzę narzędzia, które pomagają zaplanować jazdę, sprawdzić lokalne komunikaty lub zautomatyzować trening. Pracuję z Pythonem, JavaScriptem i ESP32.
+Tworzę aplikacje webowe do analizy tras i danych publicznych oraz urządzenia treningowe na ESP32.
 
 ## Wybrane projekty
 
-### Rule9 · pogoda na trasie rowerowej
+### Rule9 — pogoda na trasie
 
-Aplikacja webowa, która sprawdza prognozę wzdłuż trasy GPX z uwzględnieniem godziny startu i tempa jazdy. Pokazuje m.in. wiatr i ryzyko opadów na trasie. Obsługuje też import tras ze Stravy.
+Aplikacja webowa dla rowerzystów, która sprawdza prognozę wiatru, opadów i temperatury wzdłuż trasy GPX lub ze Stravy z uwzględnieniem godziny startu i tempa jazdy.
 
-[Sprawdź pogodę na trasie w Rule9](https://rule9.bike/)
+[Otwórz aplikację Rule9](https://rule9.bike/)
 
-### Monitor OSD Community · komunikaty o przerwach w dostawie prądu
+### Monitor OSD Community — mapa przerw w dostawie prądu
 
-Projekt w Pythonie, który porządkuje komunikaty o awariach i planowanych wyłączeniach od pięciu operatorów sieci dystrybucyjnych. Udostępnia mapę miejscowości, historię zdarzeń i API do odczytu.
+Projekt w Pythonie porządkujący komunikaty o awariach i planowanych wyłączeniach od pięciu operatorów sieci dystrybucyjnych. Udostępnia mapę miejscowości, historię zdarzeń i API do odczytu.
 
-[Kod i dokumentacja Monitor OSD](https://github.com/Ankudev/Monitor_OSD_Community) · [Demo z symulowanymi zdarzeniami](https://osd-demo.bieda.it/)
+[Demo (dane symulowane)](https://osd-demo.bieda.it/) · [Kod i dokumentacja](https://github.com/Ankudev/Monitor_OSD_Community)
 
-### HRM SmartFan · nawiew sterowany tętnem
+### HRM SmartFan — nawiew sterowany tętnem
 
-Sterownik wentylatora na ESP32-S3 dla osób trenujących w domu. Odczytuje tętno z pasa przez Bluetooth Low Energy i dostosowuje moc nawiewu. Ustawienia można zmieniać w panelu na telefonie.
+Sterownik wentylatora treningowego na ESP32-S3, który odczytuje tętno z pasa Bluetooth Low Energy, płynnie reguluje moc nawiewu i udostępnia panel sterowania przez Wi-Fi.
 
-[Kod i dokumentacja HRM SmartFan](https://github.com/Ankudev/HRM_SmartFan_Controller)
+[Kod i instrukcja budowy](https://github.com/Ankudev/HRM_SmartFan_Controller) · [Wydanie v2.4 (firmware)](https://github.com/Ankudev/HRM_SmartFan_Controller/releases/tag/v2.4)
